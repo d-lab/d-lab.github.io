@@ -3,7 +3,17 @@ import { getAllPosts } from '@/lib/posts';
 import { canonicalUrl, parseOptionalDate } from '@/lib/site';
 
 // /now/ is excluded while it is marked noindex. See SEO.md.
-const staticRoutes = ['/', '/about/', '/people/', '/publications/', '/blog/', '/gallery/', '/visiting/', '/sponsors/'];
+const staticRoutes = [
+  '/',
+  '/about/',
+  '/people/',
+  '/publications/',
+  '/blog/',
+  '/newsletters/',
+  '/gallery/',
+  '/visiting/',
+  '/sponsors/',
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: MetadataRoute.Sitemap = staticRoutes.map((path) => ({

@@ -36,6 +36,7 @@ Canonical page URLs use lowercase slugs and trailing slashes, matching `trailing
 | Publications | `/publications/` |
 | Blog index | `/blog/` |
 | Blog post | `/blog/[slug]/` |
+| Newsletters | `/newsletters/` |
 | Gallery | `/gallery/` |
 | Sponsors | `/sponsors/` |
 | Visiting | `/visiting/` |
@@ -123,8 +124,9 @@ Add `logo` once a suitable image exists. Google requires a crawlable image of at
 ### Pages
 
 - About uses `AboutPage` about the organization ID.
-- People, Blog, and Gallery use `CollectionPage` with an `ItemList`. Publications and Sponsors use `CollectionPage` without a list.
+- People, Blog, Newsletters, and Gallery use `CollectionPage` with an `ItemList`. Publications and Sponsors use `CollectionPage` without a list.
 - People entries are `Person` items with `jobTitle`, `url` when a personal website exists, and `memberOf` or `alumniOf` pointing to the organization ID.
+- Newsletter entries are `DigitalDocument` items pointing to their PDF URLs with `encodingFormat: "application/pdf"`.
 - Gallery entries are `ImageObject` items with the photograph's alt text as caption.
 - Visiting uses `WebPage`. Only valid schema.org types may be used.
 

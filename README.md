@@ -81,6 +81,13 @@ Put post images in `public/images/blog` and reference them as `../../images/blog
 
 See the article checklist in [`SEO.md`](./SEO.md) before publishing.
 
+### Newsletters
+
+1. Add the PDF to `public/newsletters/` using a lowercase hyphenated filename, such as `dlab-newsletter-dec-2027.pdf`. It is published directly at `/newsletters/<file>`.
+2. Add an entry at the top of `newsletterEntries` in `data/newsletters.ts` with its title, date, page count, summary, and highlights.
+
+PDFs in `public/newsletters/` that are not listed yet still appear at the top of `/newsletters/` with a fallback title and automatic file size, so a new upload is never hidden.
+
 ### Gallery
 
 1. Add the photograph to `public/images/group_pics` (`.jpg`, `.jpeg`, `.png`, `.webp`, or `.avif`). Full-resolution files are fine.
@@ -106,14 +113,14 @@ Most homepage content updates itself: the latest five publications and three blo
 | --- | --- |
 | `app/` | Routes, root layout, `not-found.tsx`, `robots.ts`, `sitemap.ts`, `globals.css` (design tokens), and `favicon.ico` (the lab logo; see [`DESIGN.md`](./DESIGN.md#logo)). |
 | `components/` | Navigation, footer, page header band and frames (`ReadingPage`, `CollectionPage`), person, publication, post, and sponsor components, theme switcher, structured-data helper. |
-| `data/` | People, publications, sponsors, gallery order and alt text, and the gallery loader. |
+| `data/` | People, publications, sponsors, newsletters, gallery order and alt text, and the gallery and newsletter loaders. |
 | `lib/site.ts` | Site constants, entity IDs, canonical URLs, and `createPageMetadata()`. |
 | `lib/navigation.ts` | The one route list used by the desktop menu, mobile menu, and footer. |
 | `lib/people.ts`, `lib/publications.ts`, `lib/posts.ts` | Data helpers for people, publications, and blog posts. |
 | `lib/images.ts` | Looks up web-sized image copies. |
 | `lib/withBasePath.ts` | Prefixes asset paths when the site is built under a sub-path. |
 | `posts/` | Blog posts in Markdown. |
-| `public/` | Images, the social card `og.jpg`, and the Google Search Console verification file. |
+| `public/` | Images, newsletter PDFs (`public/newsletters/`), the social card `og.jpg`, and the Google Search Console verification file. |
 | `scripts/` | Image optimisation and publication sync scripts. |
 
 ## Deployment

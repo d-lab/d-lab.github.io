@@ -9,6 +9,7 @@ export const navigationItems: NavigationItem[] = [
   { href: '/people/', label: 'People' },
   { href: '/publications/', label: 'Publications' },
   { href: '/blog/', label: 'Blog' },
+  { href: '/newsletters/', label: 'Newsletters' },
   { href: '/gallery/', label: 'Gallery' },
   { href: '/visiting/', label: 'Visiting' },
   { href: '/sponsors/', label: 'Sponsors' },
